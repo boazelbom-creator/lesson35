@@ -1,0 +1,8 @@
+venv/
+frames_clean/
+frames_mv/
+out_frames/
+output.mp4
+*.mp4
+__pycache__/
+*.pyc
